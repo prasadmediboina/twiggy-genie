@@ -1,0 +1,2 @@
+[{"id":"r1","name":"Sample Tiffins","city":"Bengaluru","cuisine":"South Indian","rating":4.4,"distanceKm":2,"isOpen":true},
+{"id":"r2","name":"Sample Grill","city":"Bengaluru","cuisine":"North Indian","rating":4.1,"distanceKm":5,"isOpen":false}]
